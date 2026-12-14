@@ -210,17 +210,7 @@ $$
 
 For example:
 
-$$
-\begin{bmatrix}
-1 & 2 \\
-3 & 4
-\end{bmatrix}^{T}
-=
-\begin{bmatrix}
-1 & 3 \\
-2 & 4
-\end{bmatrix}
-$$
+$$\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}^{T} = \begin{bmatrix} 1 & 3 \\ 2 & 4 \end{bmatrix}$$
 
 ---
 
