@@ -6,7 +6,7 @@
 
 ## Installation
 
-1. To begin, search for **“MetaMatrix”** in Roblox Studio under plugins, or [visit this link](link).
+1. To begin, search for **“MetaMatrix”** in Roblox Studio under plugins.
 2. Once installed, open the plugin.
 3. Then, click the **“Install MetaMatrix”** button.
 4. To begin using the library, create a script, and require `game.ReplicatedStorage.MetaMatrix.Matrix`.
@@ -179,25 +179,37 @@ Both rows and columns start at `1`. `Get` returns `nil` if the position is outsi
 ---
 
 ### Clone & Zero
+
 To make an identical copy of a matrix, call `Clone`:
+
 ```lua
 local B = A:Clone()
 ```
+
 To set every element of a matrix to `0`, call `Zero`. This changes the matrix itself, and returns nothing:
+
 ```lua
 A:Zero()
 ```
+
 ---
+
 ### Transpose
+
 Transposing a matrix swaps its rows and columns. Say **A** is a matrix of $m \times n$:
+
 ```lua
 local B = A:Transpose()
 ```
+
 **B** would be a matrix of $n \times m$. Each element is calculated as:
+
 $$
 B_{ij} = A_{ji}
 $$
+
 For example:
+
 $$
 \begin{bmatrix}
 1 & 2 \\
@@ -209,24 +221,37 @@ $$
 2 & 4
 \end{bmatrix}
 $$
+
 ---
+
 ### Hadamard Product
+
 The Hadamard product multiplies two matrices element by element, instead of using standard matrix multiplication.
+
 ```lua
 local C = A:Hadamard(B)
 ```
+
 Each element is calculated as:
+
 $$
 C_{ij} = A_{ij} \cdot B_{ij}
 $$
+
 > **Do note**, the rows and columns of both matrices must match in order to use the Hadamard product.
+
 ---
+
 ### Determinant
+
 To get the determinant of a matrix, call `Determinant`. It returns a number.
+
 ```lua
 local det = A:Determinant()
 ```
+
 For a 2×2 matrix, this is:
+
 $$
 \det\begin{bmatrix}
 a & b \\
@@ -234,21 +259,34 @@ c & d
 \end{bmatrix}
 = ad - bc
 $$
+
 > **Do note**, the matrix must be square (same number of rows and columns).
+
 ---
+
 ### Inverse
+
 To get the inverse of a matrix, call `Inverse`. It returns a new matrix.
+
 ```lua
 local Inv = A:Inverse()
 ```
+
 The inverse satisfies:
+
 $$
 A \cdot A^{-1} = I
 $$
+
 > **Do note**, the matrix must be square.
+
 ---
+
 ### Printing
+
 Matrices can be turned into a readable string with `tostring`, which is useful for debugging:
+
 ```lua
 print(tostring(A))
 ```
+
