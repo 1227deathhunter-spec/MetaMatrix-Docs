@@ -6,7 +6,7 @@
 
 ## Installation
 
-1. To begin, search for **“MetaMatrix”** in Roblox Studio under plugins, or [visit this link](link).
+1. To begin, search for **“MetaMatrix”** in Roblox Studio under plugins.
 2. Once installed, open the plugin.
 3. Then, click the **“Install MetaMatrix”** button.
 4. To begin using the library, create a script, and require `game.ReplicatedStorage.MetaMatrix.Matrix`.
@@ -289,3 +289,4 @@ Matrices can be turned into a readable string with `tostring`, which is useful f
 ```lua
 print(tostring(A))
 ```
+
